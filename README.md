@@ -13,7 +13,7 @@ output : `오빠~ 오늘 날씨 궁금해? ☀️🌦️` <br>
 ## 실행 방법
 bot.py에 봇 토큰 및 API를 넣어주세요
 
-
+[이용 약관](https://github.com/boiledSANS/yeomim_bot/blob/main/%EC%9D%B4%EC%9A%A9%EC%95%BD%EA%B4%80.md) / [개인정보 처리방침](https://github.com/boiledSANS/yeomim_bot/blob/main/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8.md)
 > _이 작품의 코드는 매우 비효율적으로 작동하며, <br>
 > 로그 및 기타 저장방식을 로컬로 합니다. <br>
 > 또한 AI를 사용하여 만들었습니다._ <br>
